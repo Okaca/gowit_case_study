@@ -1,4 +1,3 @@
-````markdown
 # Playwright UI Automation Suite
 
 This project contains end-to-end (E2E) tests for the [Demoblaze](https://demoblaze.com/) website. It uses Playwright to validate user flows such as category navigation and the "Add to Cart" functionality.
@@ -33,4 +32,3 @@ This project contains end-to-end (E2E) tests for the [Demoblaze](https://demobla
    ```bash
    npx playwright test
    ```
-````
